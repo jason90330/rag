@@ -1,0 +1,1 @@
+OPENAI_API_BASE_URL=http://127.0.0.1:8000/v1 OPENAI_API_KEY=Qwen/Qwen3-VL-2B-Instruct open-webui serve

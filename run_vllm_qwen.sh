@@ -1,0 +1,12 @@
+LD_LIBRARY_PATH=/home/jason/anaconda3/envs/py310/lib/python3.10/site-packages/nvidia/cu13/lib:$LD_LIBRARY_PATH /home/jason/anaconda3/envs/py310/bin/vllm serve Qwen/Qwen3-VL-2B-Instruct \
+    --port 8000 \
+    --trust-remote-code \
+    --max-model-len 12800 \
+    --dtype bfloat16 \
+    --gpu-memory-utilization 0.5 \
+    --kv-cache-dtype fp8 \
+    --enable-prefix-caching \
+    --max-num-seqs 1 \
+    --limit-mm-per-prompt '{"image": 0}' \
+    --enable-auto-tool-choice \
+    --tool-call-parser qwen3_coder
