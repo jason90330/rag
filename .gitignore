@@ -1,0 +1,6 @@
+.env
+./data/*
+./data_parsed/*
+./uploads/*
+./.venv/*
+./__pycache__/*
